@@ -758,7 +758,15 @@
           return;
         }
 
-        const firebaseConfig = JSON.parse(__firebase_config);
+        const firebaseConfig = {
+  apiKey: "AIzaSyC9fBNt7c4luxS0JksHtQJhzkCGxUoAirA",
+  authDomain: "apex-year.firebaseapp.com",
+  projectId: "apex-year",
+  storageBucket: "apex-year.firebasestorage.app",
+  messagingSenderId: "508246441203",
+  appId: "1:508246441203:web:cee58a878ac82f11234b86",
+  measurementId: "G-C99D4748JK"
+};
         const app = initializeApp(firebaseConfig);
         auth = getAuth(app);
         db = getFirestore(app);
